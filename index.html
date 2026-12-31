@@ -8,8 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Reddit+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1019);--soft:light-dark(#f4f6fb,#131a27);--card:light-dark(#ffffff,#171f2e);--ink:light-dark(#141a2b,#e9edf6);--mute:light-dark(#555e72,#9ca6bb);--line:light-dark(#e1e5ef,#283248);--teal:light-dark(#1f45d1,#8aa6ff);--teal2:light-dark(#e7ecff,#18224a);--dark:#0f1a3a;--coral:light-dark(#d9480f,#ff8a5b);--green:light-dark(#067647,#4ade80)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0c1019);--soft:light-dark(#f4f6fb,#131a27);--card:light-dark(#ffffff,#171f2e);--ink:light-dark(#141a2b,#e9edf6);--mute:light-dark(#555e72,#9ca6bb);--line:light-dark(#e1e5ef,#283248);--teal:light-dark(#1f45d1,#8aa6ff);--teal2:light-dark(#e7ecff,#18224a);--dark:#0f1a3a;--coral:light-dark(#d9480f,#ff8a5b);--green:light-dark(#067647,#4ade80)}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Reddit Sans','Anuphan',system-ui,sans-serif;overflow-x:clip}
 html[data-lang=en] [lang=th],html[data-lang=th] [lang=en]{display:none!important}
@@ -124,7 +124,7 @@ nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px;padding-inlin
 .fc{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:0 22px 44px -30px rgba(15,30,90,.45)}
 .vis{margin:-26px -24px 6px;aspect-ratio:16/10;background:var(--teal2);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
 .vis.lb img{width:88%;border-radius:8px 8px 0 0;box-shadow:0 10px 28px -12px rgba(15,30,90,.5)}
-.vis.ph{gap:4%;padding:0 6%}.vis.ph img{width:28%;border-radius:14px 14px 0 0;box-shadow:0 10px 24px -12px rgba(0,0,0,.45);transform:translateY(12%)}.vis.ph img:nth-child(2){transform:translateY(4%)}
+.vis.ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5%;align-items:start;padding:7% 9% 0;background:linear-gradient(160deg,#e3f3d6,#cfe9bf)}.vis.ph img{width:100%;height:auto;border-radius:16px 16px 0 0;border:4px solid #1d2328;border-bottom:0;box-shadow:0 14px 30px -14px rgba(0,0,0,.45)}.vis.ph img:nth-child(2){margin-top:-6%}
 .vis.sy{flex-direction:column;align-items:center;justify-content:center;gap:10px}.vis.sy div{display:flex;gap:8px}.vis.sy b{font:600 clamp(26px,3vw,36px)/1 'Anuphan',sans-serif;background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;box-shadow:0 10px 24px -14px rgba(15,30,90,.5)}.vis.sy b:nth-child(2){color:var(--teal)}.vis.sy b:nth-child(3){color:var(--coral)}.vis.sy span{font-size:13px;color:var(--mute)}
 .fc h3{font-size:21px}.fc p{margin:0;color:var(--mute);font-size:15px}
 .mt{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}.mt b{font-size:30px;line-height:1;color:var(--teal)}.mt b .ic{width:.6em;height:.6em;vertical-align:.06em;margin:0 .1em}.mt span{color:var(--mute);font-size:14px}
