@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chanaphath Malilert portfolio</title>
+<meta name="claude:search" content="A personal UX/UI design portfolio website with a home page and a full case study. The case study redesigns a university learning management system, showing old and new screens side by side, student feedback, click-count comparisons, design iterations, a design system and mobile screens. It also lists software, AI and aerospace projects, awards, a publication, leadership roles and skills. Clean white layout with cobalt blue accents and deep navy bands, in English, similar to a designer's portfolio or Behance case study.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600;700&family=Reddit+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1019);--soft:light-dark(#f4f6fb,#131a27);--card:light-dark(#ffffff,#171f2e);--ink:light-dark(#141a2b,#e9edf6);--mute:light-dark(#555e72,#9ca6bb);--line:light-dark(#e1e5ef,#283248);--teal:light-dark(#1f45d1,#8aa6ff);--teal2:light-dark(#e7ecff,#18224a);--dark:#0f1a3a;--coral:light-dark(#d9480f,#ff8a5b);--green:light-dark(#067647,#4ade80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Reddit Sans','Anuphan',system-ui,sans-serif;overflow-x:clip}
+html[data-lang=en] [lang=th],html[data-lang=th] [lang=en]{display:none!important}
+html[data-lang=th] body{font-family:'Anuphan','Reddit Sans',system-ui,sans-serif}
+a{color:var(--teal)}img{max-width:100%;display:block}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:10px}h3{font-size:20px}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);max-width:68ch;margin:0 0 28px}
+.soft{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card);font-size:15.5px}
+.btn.p{background:var(--teal);border-color:var(--teal);color:var(--bg)}
+.ic{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;background:currentColor;-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;flex:none}
+.ic.r{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E")}
+.ic.l{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 12H5M11 6l-6 6 6 6'/%3E%3C/svg%3E")}
+.ic.x{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17 17 7M8 7h9v9'/%3E%3C/svg%3E")}
+.ic.c{--m:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m9 6 6 6-6 6'/%3E%3C/svg%3E")}
+.stat .ic,.nums .ic{width:.62em;height:.62em;vertical-align:.06em;margin:0 .1em}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;line-height:1.15;margin-right:auto}.brand small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+.links{display:flex;gap:4px;flex-wrap:wrap}.links a{padding:10px 12px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.links a.on{background:var(--dark);color:#fff}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:var(--ink);font:600 13px/1 inherit;min-width:44px;min-height:36px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--dark);color:#fff}
+@media(max-width:760px){nav .wrap{flex-wrap:wrap;gap:8px;padding-block:8px}.links{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto}.links a{flex:none;padding:8px 10px}}
+</style>
+<nav><div class="wrap">
+ <a class="brand" href="#home">Chanaphath Malilert<small>UX/UI · Software &amp; AI · Aerospace</small></a>
+ <div class="links">
+  <a href="#home" data-r="home">Home</a>
+  <a href="#education" data-r="education">Education</a>
+  <a href="#experience" data-r="experience">Experience</a>
+  <a href="#projects" data-r="projects">Projects</a>
+  <a href="#awards" data-r="awards">Awards</a>
+  <a href="#skills" data-r="skills">Skills</a>
+  <a href="#contact" data-r="contact">Contact</a>
+ </div>
+</div></nav>
+
+<main id="v-home">
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(38px,5.2vw,58px);margin-bottom:14px}
+.role{font-size:clamp(18px,2vw,22px);font-weight:600;margin:0 0 12px}.role span.m{color:var(--mute);font-weight:500}
+.hero p{color:var(--mute);margin:0 0 14px;max-width:56ch}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stage{position:relative;padding:9% 12% 12% 6%;isolation:isolate}
+.fl{position:absolute;z-index:2;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;box-shadow:0 18px 36px -18px rgba(15,30,90,.55);font-size:13px;line-height:1.3;color:var(--mute);max-width:46%}
+.fl b{display:block;color:var(--ink);font-size:14.5px}.fl b::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--coral);margin-right:7px;vertical-align:.1em}
+.fl.a{top:0;left:0}.fl.b{left:0;bottom:2%}.fl.c{right:0;top:6%}
+@media(max-width:520px){.fl{font-size:11.5px;padding:7px 10px}.fl b{font-size:13px}}
+.blob{position:absolute;z-index:-1;top:-24%;left:-10%;width:145%;height:130%;pointer-events:none}
+#home{position:relative;overflow:hidden}#home::before{content:"";position:absolute;left:-150px;bottom:-170px;width:400px;height:400px;border-radius:42% 58% 63% 37%/45% 41% 59% 55%;background:var(--teal2);opacity:.8}#home .wrap{position:relative}
+.hero h1{max-width:12ch}
+.laptop{background:#1d2328;border-radius:14px 14px 4px 4px;padding:2.2% 2.2% 0;box-shadow:0 30px 60px -20px rgba(15,30,90,.45)}
+.laptop img{border-radius:4px 4px 0 0}
+.base{height:14px;margin:0 -4%;background:linear-gradient(#cfd6d9,#a8b2b6);border-radius:0 0 12px 12px}
+.phone{position:absolute;right:0;bottom:0;width:27%;background:#111;border-radius:26px;padding:2.4%;box-shadow:0 24px 44px -14px rgba(0,0,0,.5)}
+.phone img{border-radius:20px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(32px,4vw,52px)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.stat b{display:block;font-size:clamp(30px,3.4vw,42px);line-height:1;color:var(--teal);margin-bottom:8px}.stat span{color:var(--mute);font-size:14px}.stat strong{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+@media(max-width:860px){.hero{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="home"><div class="wrap">
+ <div class="hero">
+  <div>
+   <h1>Chanaphath Malilert</h1>
+   <p class="role">UX/UI Designer <span class="m">· Software &amp; AI · Aerospace systems</span></p>
+   <p>Computer engineering student at KMUTT in Bangkok, Thailand. I build across design, software and hardware: from Figma prototypes and AI web apps to rocket test stands and drones. Looking for an internship in UX/UI, software or AI.</p>
+   <div class="cta">
+    <a class="btn p" href="#leb2">View featured project <i class="ic r" aria-hidden="true"></i></a>
+    <a class="btn" href="https://github.com/PakPak27" target="_blank" rel="noopener">GitHub <i class="ic x" aria-hidden="true"></i></a>
+    <a class="btn" href="#contact">Contact</a>
+   </div>
+  </div>
+  <div class="stage" aria-label="LEB2 redesign on a laptop and a phone">
+   <svg class="blob" viewBox="0 0 600 500" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a74ff"/><stop offset="1" stop-color="#1a2f9e"/></linearGradient></defs><path fill="url(#bg1)" d="M110 60C190 0 330-10 450 30S620 150 590 290 470 490 320 480 70 450 30 330 40 110 110 60Z"/><circle cx="62" cy="58" r="9" fill="#8aa6ff" opacity=".7"/><circle cx="30" cy="200" r="5" fill="#8aa6ff" opacity=".6"/><circle cx="565" cy="430" r="14" fill="#8aa6ff" opacity=".55"/></svg>
+   <div class="fl a"><b>Best Paper Award</b>CubeSat research · 2025</div>
+   <div class="fl c"><b>WAIYAKON</b>Thai spelling AI · 2nd Runner-up</div>
+   <div class="fl b"><b>Rocket test stand</b>Spaceport America Cup</div>
+   <div class="laptop"><img src="img/new-home-notif.jpg" alt="Redesigned LEB2 My Classes page with the notifications panel open"></div><div class="base"></div>
+   <div class="phone"><img src="img/m-home.jpg" alt="Redesigned LEB2 My Classes page on a phone"></div>
+  </div>
+ </div>
+ <div class="stats">
+  <div class="stat"><b>8</b><span><strong>Projects</strong>Design, software, AI and aerospace</span></div>
+  <div class="stat"><b>5</b><span><strong>Awards</strong>3 national awards, a Best Paper and a Top 16</span></div>
+  <div class="stat"><b>1</b><span><strong>Publication</strong>Best Paper Award, IAAI conference 2025</span></div>
+  <div class="stat"><b>7</b><span><strong>Leadership roles</strong>Club, rocket team, camps and department</span></div>
+ </div>
+</div></section>
+
+<style>
+.meta{font-size:14px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips>span{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:13.5px}
+.ab3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.ab3 h3{font-size:18px;margin-bottom:10px}.ab3 p,.ab3 ul{margin:0;color:var(--mute);font-size:15.5px}.ab3 ul{padding-left:18px}.ab3 li{margin:5px 0}
+.fp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.fc{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px;box-shadow:0 22px 44px -30px rgba(15,30,90,.45)}
+.vis{margin:-26px -24px 6px;aspect-ratio:16/10;background:var(--teal2);overflow:hidden;display:flex;align-items:flex-end;justify-content:center}
+.vis.lb img{width:88%;border-radius:8px 8px 0 0;box-shadow:0 10px 28px -12px rgba(15,30,90,.5)}
+.vis.ph{gap:4%;padding:0 6%}.vis.ph img{width:28%;border-radius:14px 14px 0 0;box-shadow:0 10px 24px -12px rgba(0,0,0,.45);transform:translateY(12%)}.vis.ph img:nth-child(2){transform:translateY(4%)}
+.vis.sy{flex-direction:column;align-items:center;justify-content:center;gap:10px}.vis.sy div{display:flex;gap:8px}.vis.sy b{font:600 clamp(26px,3vw,36px)/1 'Anuphan',sans-serif;background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;box-shadow:0 10px 24px -14px rgba(15,30,90,.5)}.vis.sy b:nth-child(2){color:var(--teal)}.vis.sy b:nth-child(3){color:var(--coral)}.vis.sy span{font-size:13px;color:var(--mute)}
+.fc h3{font-size:21px}.fc p{margin:0;color:var(--mute);font-size:15px}
+.mt{display:flex;align-items:baseline;gap:10px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}.mt b{font-size:30px;line-height:1;color:var(--teal)}.mt b .ic{width:.6em;height:.6em;vertical-align:.06em;margin:0 .1em}.mt span{color:var(--mute);font-size:14px}
+.go{font-weight:600;text-decoration:none}
+.sw2{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
+.wc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}.wc h3{font-size:17px;margin:4px 0 8px}.wc ul{margin:0;padding-left:18px;color:var(--mute);font-size:14.5px}.wc li{margin:3px 0}
+.sub2{font-size:22px;margin:clamp(40px,5vw,60px) 0 16px}
+@media(max-width:900px){.ab3,.fp{grid-template-columns:1fr}}
+</style>
+<section class="band soft" id="about"><div class="wrap">
+ <div class="hd"><h2>About</h2></div>
+ <div class="ab3">
+  <div><h3>Education and experience</h3><p>I study computer engineering at KMUTT and am Vice President of the Space Technology and Astronomy Club, where I also manage the rocket team. Outside class I’ve run camp registration, taught Python and sat on the department’s student committee.</p></div>
+  <div><h3>How I approach work</h3><p>Design work starts from what frustrates users, and every change is judged by the task it makes easier. Engineering projects get the same care: a clear link between people and the system, whether that’s a web app or a drone’s ground station.</p></div>
+  <div><h3>Highlights</h3><ul><li>Co-author of a Best Paper Award paper, IAAI 2025</li><li>1st and 2nd runner-up in national competitions</li><li>Passed the Technical Report round, Spaceport America Cup 2025</li><li>Speaker at UNISEC Thailand Meetings 1 and 2</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="projects"><div class="wrap">
+ <div class="hd"><h2>Featured projects</h2>
+ <p class="lead">Three projects across UX/UI design and AI, each recognised or tested beyond the classroom.</p></div>
+ <div class="fp" id="fp"></div>
+ <h3 class="sub2" id="work">Selected engineering and software work</h3>
+ <div class="sw2" id="sw2"></div>
+</div></section>
+
+<style>
+.hd{text-align:center;max-width:720px;margin:0 auto clamp(28px,4vw,44px)}.hd .lead{margin:0 auto}
+.ap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:start}
+.ap>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;box-shadow:0 22px 44px -28px rgba(15,30,90,.45)}
+.ap>div:nth-child(even){margin-top:56px}
+.ap svg{width:60px;height:60px;margin-bottom:16px;display:block}
+.ap .bg{fill:var(--teal2)}.ap .fg{fill:none;stroke:var(--teal);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.ap .ac{fill:var(--coral)}
+.ap h3{font-size:18px;margin-bottom:8px}.ap p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:900px){.ap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ap{grid-template-columns:1fr}.ap>div:nth-child(even){margin-top:0}}
+</style>
+<section class="band soft" id="how"><div class="wrap">
+ <div class="hd"><h2>Design and engineering approach</h2>
+ <p class="lead">Four habits I bring to every project, from the first question to the final prototype.</p></div>
+ <div class="ap">
+  <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect class="bg" x="2" y="2" width="52" height="52" rx="16"/><path class="fg" d="M16 16h24a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4H27l-8 6v-6h-3a4 4 0 0 1-4-4V20a4 4 0 0 1 4-4z"/><path class="fg" d="M28 22v6"/><circle class="ac" cx="28" cy="32" r="1.8"/></svg><h3>Start from the pain</h3><p>Ask the people who use it what slows them down, then fix that before anything looks nicer.</p></div>
+  <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect class="bg" x="2" y="2" width="52" height="52" rx="16"/><path class="fg" d="M21 19l20 9-8.5 3.2L29 40z"/><path class="fg" d="M33 32l7 7"/><path class="fg" d="M16 12l2 3M12 19l3 1M23 11v3" style="stroke:var(--coral)"/></svg><h3>Count the clicks</h3><p>Describe each change as a task, like “see what’s due”, and compare the steps before and after.</p></div>
+  <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect class="bg" x="2" y="2" width="52" height="52" rx="16"/><path class="fg" d="M28 13l15 7.5-15 7.5-15-7.5z"/><path class="fg" d="M13 28l15 7.5 15-7.5"/><path class="fg" d="M13 35.5l15 7.5 15-7.5" style="stroke:var(--coral)"/></svg><h3>Design every state</h3><p>Not submitted, submitted, graded, empty, open, closed: the screen has to be clear in all of them.</p></div>
+  <div><svg viewBox="0 0 56 56" aria-hidden="true"><rect class="bg" x="2" y="2" width="52" height="52" rx="16"/><rect class="fg" x="14" y="14" width="12" height="12" rx="3"/><rect class="fg" x="30" y="14" width="12" height="12" rx="3"/><rect class="fg" x="14" y="30" width="12" height="12" rx="3"/><rect class="fg" x="30" y="30" width="12" height="12" rx="6" style="stroke:var(--coral)"/></svg><h3>Build it as a system</h3><p>Shared colours, type and components, so every screen and device stays in step.</p></div>
+ </div>
+</div></section>
+
+<style>
+.xp,.awl{list-style:none;margin:0 auto;padding:0;max-width:900px}
+.xp li{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}.xp li:last-child,.awl li:last-child{border:0}
+.xp .d{color:var(--teal);font-weight:600;font-size:14.5px}.xp b{display:block;font-size:17px}.xp .o{display:block;color:var(--ink);font-size:15px;margin:2px 0 4px}.xp p{margin:0;color:var(--mute);font-size:15px}
+.awl li{display:grid;grid-template-columns:4.5em minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line)}
+.awl .y{color:var(--teal);font-weight:700}.awl b{display:block;font-size:16.5px}.awl span{color:var(--mute);font-size:15px}.awl a{font-weight:600;font-size:14.5px;text-decoration:none;white-space:nowrap}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;max-width:1040px;margin:0 auto}
+.ed>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.ed .lab{font-size:13.5px;font-weight:600;color:var(--teal);margin-bottom:10px}.ed h3{font-size:19px;margin-bottom:6px}.ed p{margin:0 0 8px;color:var(--mute);font-size:15px}
+.st{display:inline-block;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:600;background:var(--teal2);color:var(--teal);margin:4px 6px 0 0}
+.skw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 36px;max-width:1040px;margin:0 auto}
+.skg>b{display:block;margin-bottom:8px;font-size:15px;color:var(--teal)}
+.sk{display:flex;flex-wrap:wrap;gap:8px}.sk>span{border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14.5px;background:var(--card)}
+@media(max-width:760px){.ed{grid-template-columns:1fr}}@media(max-width:560px){.xp li{grid-template-columns:1fr;gap:4px}.awl li{grid-template-columns:4em minmax(0,1fr)}.awl a{grid-column:2}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+ <div class="hd"><h2>Experience</h2>
+ <p class="lead">Leadership in the STA Club and competition teams, plus teaching and organising for computer engineering camps.</p></div>
+ <ul class="xp" id="xp"></ul>
+</div></section>
+
+<section class="band soft" id="awards"><div class="wrap">
+ <div class="hd"><h2>Selected awards</h2>
+ <p class="lead">Results from national competitions and an international aerospace conference.</p></div>
+ <ul class="awl" id="awl"></ul>
+</div></section>
+
+<section class="band" id="education"><div class="wrap">
+ <div class="hd"><h2>Education and publication</h2></div>
+ <div class="ed">
+  <div><div class="lab">Degree</div><h3>B.Eng. Computer Engineering</h3><p>King Mongkut’s University of Technology Thonburi (KMUTT)</p><span class="st">Studying</span></div>
+  <div><div class="lab">Publication</div><h3>Hollow Sphere Platform for Attitude Control Testing of CubeSat</h3><p>J. Pratvittaya, W. Meetunyakron, T. Yaisungnoen, <b style="color:var(--ink)">C. Malilert</b> · <i>KIRIM – IAAI Asia Conference Proceedings</i>, 2025</p><span class="st">Published</span><span class="st" style="background:var(--teal);color:var(--bg)">Best Paper Award</span><p style="margin:14px 0 0"><a class="go" href="https://kirim.kmutt.ac.th/converis/portal/detail/Publication/1532419603?lang=en_GB" target="_blank" rel="noopener">View publication on KMUTT KIRIM <i class="ic x" aria-hidden="true"></i></a></p></div>
+ </div>
+</div></section>
+
+<section class="band soft" id="skills"><div class="wrap">
+ <div class="hd"><h2>Skills</h2></div>
+ <div class="skw" id="skl"></div>
+</div></section>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.ct div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}.ct b{display:block;font-size:14px;color:var(--mute);font-weight:500}.ct span{font-weight:600;overflow-wrap:anywhere}
+.note{font-size:13.5px;color:var(--mute);margin-top:12px}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+</style>
+<section class="band" id="contact"><div class="wrap">
+ <h2><span lang="en">Contact</span><span lang="th">ติดต่อ</span></h2>
+ <p class="lead"><span lang="en">Looking for an internship in UX/UI design, software or AI. Happy to talk about projects, too.</span><span lang="th">ยินดีพูดคุยเรื่องฝึกงาน โปรเจกต์ดีไซน์และซอฟต์แวร์ หรือเรื่องอวกาศ</span></p>
+ <div class="ct">
+  <div><b><span lang="en">Email</span><span lang="th">อีเมล</span></b><span><a href="mailto:pakkateema.6838@gmail.com">pakkateema.6838@gmail.com</a></span></div>
+  <div><b>LinkedIn</b><span><a href="https://www.linkedin.com/in/chanaphath-malilert-b34744356/" target="_blank" rel="noopener">linkedin.com/in/chanaphath-malilert-b34744356</a></span></div>
+  <div><b>GitHub</b><span><a href="https://github.com/PakPak27" target="_blank" rel="noopener">github.com/PakPak27</a></span></div>
+  <div><b><span lang="en">Phone</span><span lang="th">โทรศัพท์</span></b><span><a href="tel:+66957957684">095-795-7684</a></span></div>
+  <div><b>Location</b><span>Bangkok, Thailand</span></div>
+  <div><b>LEB2 prototype</b><span><a href="https://www.figma.com/proto/bSffJ4fehzzYXKwLDe2TUr/LEB-2-WEB-redesign?page-id=0%3A1&amp;node-id=1-2&amp;p=f&amp;viewport=-1257%2C-503%2C0.76&amp;t=1oYRNt55CIrSTjP8-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A2&amp;show-proto-sidebar=1" target="_blank" rel="noopener"><span lang="en">Open the prototype</span><span lang="th">เปิด prototype</span> <i class="ic x" aria-hidden="true"></i></a></span></div>
+ </div>
+</div></section>
+</main>
+
+<main id="v-leb2" hidden>
+
+<style>
+.cs-hero{background:var(--dark);color:#fff}
+.cs-hero .k{color:#a9bcff;font-weight:600;margin-bottom:10px}
+.cs-hero h1{font-size:clamp(34px,4.8vw,54px);max-width:20ch;margin-bottom:16px}
+.cs-hero p{color:#c7d2d6;max-width:62ch;margin:0}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:28px 0}
+.facts div{border-top:1px solid rgba(255,255,255,.2);padding-top:10px}.facts b{display:block;font-size:13.5px;color:#a9bcff;font-weight:500}.facts span{font-size:15.5px}
+.cover{border-radius:12px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+.toc a{flex:none;padding:8px 12px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:14.5px;border:1px solid var(--line)}
+@media(min-width:900px){.toc{position:sticky;top:64px;z-index:10}}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band cs-hero"><div class="wrap">
+ <a href="#projects" style="color:#a9bcff;text-decoration:none"><i class="ic l" aria-hidden="true"></i> <span lang="en">All projects</span><span lang="th">โปรเจกต์ทั้งหมด</span></a>
+ <p class="k" style="margin-top:18px">Case study · LEB2 redesign</p>
+ <h1><span lang="en">Students shouldn't have to hunt for their homework</span><span lang="th">นักศึกษาไม่ควรต้องตามหาการบ้านของตัวเอง</span></h1>
+ <p lang="en">LEB2 is KMUTT's learning platform. It has everything students need, but work that's due, class times and scores are buried several clicks deep in each course. I redesigned the path students use every day so the most important thing is always the first thing they see.</p>
+ <p lang="th">LEB2 คือระบบการเรียนของ มจธ. มีข้อมูลที่นักศึกษาต้องใช้ครบ แต่งานที่ต้องส่ง เวลาเรียน และคะแนน ซ่อนอยู่ลึกหลายคลิกในแต่ละวิชา ฉันจึงรีดีไซน์เส้นทางที่นักศึกษาใช้ทุกวัน ให้สิ่งที่สำคัญที่สุดเป็นสิ่งแรกที่เห็นเสมอ</p>
+ <div class="facts">
+  <div><b><span lang="en">Role</span><span lang="th">บทบาท</span></b><span lang="en">Solo UX/UI designer</span><span lang="th">UX/UI designer คนเดียว</span></div>
+  <div><b><span lang="en">Timeline</span><span lang="th">ช่วงเวลา</span></b><span lang="en">December 2026</span><span lang="th">ธันวาคม 2569</span></div>
+  <div><b><span lang="en">Tools</span><span lang="th">เครื่องมือ</span></b><span>Figma · Prototyping · Variables</span></div>
+  <div><b><span lang="en">Deliverables</span><span lang="th">ผลงาน</span></b><span lang="en">28 screens · 4 prototype flows</span><span lang="th">28 หน้าจอ · prototype 4 flow</span></div>
+ </div>
+ <div class="cta" style="margin:0 0 26px"><a class="btn p" href="https://www.figma.com/proto/bSffJ4fehzzYXKwLDe2TUr/LEB-2-WEB-redesign?page-id=0%3A1&amp;node-id=1-2&amp;p=f&amp;viewport=-1257%2C-503%2C0.76&amp;t=1oYRNt55CIrSTjP8-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A2&amp;show-proto-sidebar=1" target="_blank" rel="noopener"><span lang="en">View prototype in Figma</span><span lang="th">ดู prototype ใน Figma</span> <i class="ic x" aria-hidden="true"></i></a></div>
+ <div class="cover"><img src="img/new-home.jpg" alt="Redesigned LEB2 My Classes page with due-soon cards and course cards"></div>
+</div></section>
+<div class="toc">
+ <a href="#cs-scope"><span lang="en">Scope</span><span lang="th">ขอบเขต</span></a><a href="#cs-problem"><span lang="en">Problem</span><span lang="th">ปัญหา</span></a><a href="#cs-voices"><span lang="en">Student feedback</span><span lang="th">ฟีดแบค</span></a><a href="#cs-tasks"><span lang="en">Tasks</span><span lang="th">Task</span></a><a href="#cs-ba"><span lang="en">Before / after</span><span lang="th">ก่อน / หลัง</span></a><a href="#cs-iter"><span lang="en">Iterations</span><span lang="th">การปรับแบบ</span></a><a href="#cs-sys"><span lang="en">Design system</span><span lang="th">Design system</span></a><a href="#cs-mobile"><span lang="en">Mobile & Thai</span><span lang="th">มือถือและภาษาไทย</span></a><a href="#cs-next"><span lang="en">Next</span><span lang="th">ขั้นต่อไป</span></a>
+</div>
+
+<style>
+.scope{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:8px}
+.scope span{background:var(--teal);color:#fff;border-radius:10px;padding:10px 14px;font-weight:600;font-size:15px}.scope i{color:var(--mute);font-style:normal}
+.scope span.x{background:var(--soft);color:var(--mute);border:1px dashed var(--line)}
+</style>
+<section class="band" id="cs-scope"><div class="wrap">
+ <h2><span lang="en">Scope: the path students take every day</span><span lang="th">ขอบเขต: เส้นทางที่นักศึกษาใช้ทุกวัน</span></h2>
+ <p class="lead"><span lang="en">LEB2 has many areas. I focused on the four pages a student goes through to find, do and check their work, and left Community, Support and the instructor side for later.</span><span lang="th">LEB2 มีหลายส่วน ฉันโฟกัส 4 หน้าที่นักศึกษาใช้เพื่อหา ทำ และเช็คงานของตัวเอง ส่วน Community, Support และฝั่งผู้สอนเก็บไว้ทำทีหลัง</span></p>
+ <div class="scope"><span>My Classes</span><i class="ic c" aria-hidden="true"></i><span>Syllabus</span><i class="ic c" aria-hidden="true"></i><span>Assessment Activity</span><i class="ic c" aria-hidden="true"></i><span><span lang="en">Assignment detail</span><span lang="th">รายละเอียดงาน</span></span><i>+</i><span lang="en" class="x">Community · Support · Instructor (out of scope)</span><span lang="th" class="x">Community · Support · ฝั่งผู้สอน (นอกขอบเขต)</span></div>
+</div></section>
+
+<style>
+.pb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.pl{list-style:none;margin:0;padding:0;counter-reset:p}
+.pl li{counter-increment:p;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.pl li::before{content:counter(p);width:32px;height:32px;border-radius:50%;background:#fde7dd;color:#c2410c;display:grid;place-items:center;font-weight:700;font-size:14px}
+.pl b{display:block}.pl span{color:var(--mute);font-size:15px}
+.shotf{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+figure{margin:0}
+@media(max-width:860px){.pb{grid-template-columns:1fr}}
+</style>
+<section class="band soft" id="cs-problem"><div class="wrap">
+ <h2><span lang="en">The problem: everything is there, nothing is in front</span><span lang="th">ปัญหา: ข้อมูลครบ แต่ไม่มีอะไรอยู่ข้างหน้า</span></h2>
+ <p class="lead"><span lang="en">The old home page is a wall of identical course tiles. To learn what's due, a student opens every course one by one.</span><span lang="th">หน้าแรกเดิมเป็นการ์ดวิชาหน้าตาเหมือนกันเรียงกัน ถ้าอยากรู้ว่ามีงานอะไรต้องส่ง ต้องเปิดเข้าไปทีละวิชา</span></p>
+ <div class="pb">
+  <ol class="pl">
+   <li><div><b><span lang="en">No overview of work due</span><span lang="th">ไม่มีภาพรวมงานที่ต้องส่ง</span></b><span lang="en">The home page lists courses only.</span><span lang="th">หน้าแรกแสดงแค่รายชื่อวิชา</span></div></li>
+   <li><div><b><span lang="en">Weak hierarchy</span><span lang="th">ลำดับความสำคัญไม่ชัด</span></b><span lang="en">Scores and deadlines look like every other line of text.</span><span lang="th">คะแนนและกำหนดส่งดูเหมือนข้อความอื่นทุกบรรทัด</span></div></li>
+   <li><div><b><span lang="en">Split navigation</span><span lang="th">เมนูแยกส่วนเกินจำเป็น</span></b><span lang="en">The sidebar separates ASSESSMENT from COURSE.</span><span lang="th">sidebar แยก ASSESSMENT ออกจาก COURSE</span></div></li>
+   <li><div><b><span lang="en">Unclear controls</span><span lang="th">ตัวควบคุมไม่สื่อความหมาย</span></b><span lang="en">The semester picker shows "S/2024" with no hint that S means summer.</span><span lang="th">ตัวเลือกภาคเรียนแสดง "S/2024" โดยไม่บอกว่า S คือภาคฤดูร้อน</span></div></li>
+   <li><div><b><span lang="en">Desktop only</span><span lang="th">ออกแบบมาเฉพาะจอกว้าง</span></b><span lang="en">Sidebars and tables don't fit a phone.</span><span lang="th">sidebar และตารางไม่เหมาะกับจอมือถือ</span></div></li>
+   <li><div><b><span lang="en">Hard-to-use support chat</span><span lang="th">แชทแจ้งปัญหาใช้ยาก</span></b><span lang="en">A form asks for your name and email even though you're signed in.</span><span lang="th">ฟอร์มให้กรอกชื่อและอีเมลเอง ทั้งที่ล็อกอินอยู่แล้ว</span></div></li>
+  </ol>
+  <figure><div class="shotf"><img src="img/old-home.jpg" alt="Old LEB2 Published Classes page"></div><figcaption><span lang="en">Old "Published Classes" page</span><span lang="th">หน้า "Published Classes" แบบเดิม</span></figcaption></figure>
+ </div>
+</div></section>
+
+<style>
+.vq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.vq blockquote{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;font-size:16px}
+.vq blockquote p{margin:0 0 12px}.vq cite{font-style:normal;font-size:13.5px;color:var(--teal);font-weight:600}
+@media(max-width:960px){.vq{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.vq{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cs-voices"><div class="wrap">
+ <h2><span lang="en">What students told me</span><span lang="th">สิ่งที่นักศึกษาบอก</span></h2>
+ <p class="lead"><span lang="en">I asked friends who use LEB2 what frustrates them. Four themes came up, and each one became a feature.</span><span lang="th">ฉันถามเพื่อนที่ใช้ LEB2 ว่าหงุดหงิดตรงไหน ได้ 4 เรื่องหลัก และแต่ละเรื่องกลายเป็นฟีเจอร์</span></p>
+ <div class="vq">
+  <blockquote><p lang="en">"I never know if there's homework or a quiz unless I click through and check myself."</p><p lang="th">"ไม่รู้เลยว่ามีการบ้านหรือควิซไหม ต้องกดหลายต่อเช็คเอง"</p><cite><i class="ic r" aria-hidden="true"></i> <span lang="en">Notifications + Due soon</span><span lang="th">แจ้งเตือน + Due soon</span></cite></blockquote>
+  <blockquote><p lang="en">"I want a warning when the due date is close."</p><p lang="th">"อยากให้มีเตือนวันใกล้ส่ง"</p><cite><i class="ic r" aria-hidden="true"></i> <span lang="en">Urgency colours on due cards</span><span lang="th">สีบอกความเร่งด่วนบนการ์ดงาน</span></cite></blockquote>
+  <blockquote><p lang="en">"It takes too many clicks to find the page I need."</p><p lang="th">"ต้องกดหลายคลิกกว่าจะเจอหน้าที่หา"</p><cite><i class="ic r" aria-hidden="true"></i> <span lang="en">Shorter paths, merged sidebar</span><span lang="th">เส้นทางสั้นลง รวม sidebar</span></cite></blockquote>
+  <blockquote><p lang="en">"After I upload, it doesn't feel like it was sent. It isn't clear that I've submitted."</p><p lang="th">"อัพงานละรู้สึกว่าได้อัพลงไป อันนี้ไม่ค่อยชัดเท่าไรหาว่าส่งแล้ว"</p><cite><i class="ic r" aria-hidden="true"></i> <span lang="en">Submission flow with confirmation</span><span lang="th">ขั้นตอนส่งงานพร้อมหน้ายืนยัน</span></cite></blockquote>
+ </div>
+</div></section>
+
+<style>
+.tk{display:grid;gap:22px;max-width:900px}
+.tk .t{font-weight:600;margin-bottom:8px}
+.bar{display:grid;grid-template-columns:70px minmax(0,1fr) 64px;align-items:center;gap:10px;margin:5px 0;font-size:14.5px}
+.bar i{display:block;height:22px;border-radius:6px;background:#f4a582}.bar.n i{background:var(--teal)}
+.bar b{text-align:right}
+</style>
+<section class="band soft" id="cs-tasks"><div class="wrap">
+ <h2><span lang="en">Measured in clicks, not looks</span><span lang="th">วัดด้วยจำนวนคลิก ไม่ใช่ความสวย</span></h2>
+ <p class="lead"><span lang="en">Clicks from the home page after signing in, for a student with seven courses. New-design counts come from the Figma prototype.</span><span lang="th">จำนวนคลิกจากหน้าแรกหลังล็อกอิน กรณีลงเรียน 7 วิชา ตัวเลขแบบใหม่นับจาก prototype ใน Figma</span></p>
+ <div class="tk" id="tk"></div>
+ <p class="note"><span lang="en">The old-site counts for finding a due date (3 clicks) and opening an assignment (3–4 clicks) were counted on the live site; the class-time figure is an estimate. In the new design, due dates are already on the home page.</span><span lang="th">ตัวเลขของเว็บเดิมในการหากำหนดส่ง (3 คลิก) และเปิดงาน (3–4 คลิก) นับจากเว็บจริง ส่วนการดูเวลาเรียนเป็นการประมาณ ในแบบใหม่กำหนดส่งอยู่บนหน้าแรกเลย</span></p>
+</div></section>
+
+<style>
+.ba{display:grid;gap:clamp(40px,5vw,72px)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.pair .tag{display:inline-block;font-size:13px;font-weight:700;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.old .tag{background:var(--soft);color:var(--mute);border:1px solid var(--line)}.new .tag{background:var(--teal2);color:var(--teal)}
+.chg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.chg div{border-left:3px solid var(--teal);padding:2px 0 2px 14px}.chg b{display:block;margin-bottom:2px}.chg span{color:var(--mute);font-size:15px}
+.ba h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:6px}.ba .sub{color:var(--mute);margin:0 0 16px;max-width:70ch}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.flow figure{position:relative}.flow .n{position:absolute;top:10px;left:10px;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:860px){.pair,.chg,.flow,.duo{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cs-ba"><div class="wrap">
+ <h2><span lang="en">Before and after</span><span lang="th">ก่อนและหลัง</span></h2>
+ <p class="lead"><span lang="en">The header, sidebar and breadcrumb stay where students expect them. What changes is what each page puts first.</span><span lang="th">header, sidebar และ breadcrumb ยังอยู่ที่เดิมที่ผู้ใช้คุ้นเคย สิ่งที่เปลี่ยนคือแต่ละหน้าเลือกเอาอะไรไว้ข้างหน้า</span></p>
+ <div class="ba" id="ba"></div>
+</div></section>
+
+<style>
+.it{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.it figure .shotf{aspect-ratio:16/10}.it figure img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.it .pick{outline:3px solid var(--teal);outline-offset:3px}
+.why{margin-top:22px;max-width:76ch}
+@media(max-width:860px){.it{grid-template-columns:1fr}}
+</style>
+<section class="band soft" id="cs-iter"><div class="wrap">
+ <h2><span lang="en">Iterations: one colour, not seven</span><span lang="th">การปรับแบบ: สีเดียว ไม่ใช่เจ็ดสี</span></h2>
+ <p class="lead"><span lang="en">I first coloured each course by its department, then tried a gradient, and ended on flat LEB2 teal.</span><span lang="th">ตอนแรกฉันใช้สีการ์ดตามภาควิชา ต่อมาลองไล่สี และจบที่สี teal ของ LEB2 แบบสีเรียบ</span></p>
+ <div class="it">
+  <figure><div class="shotf"><img src="img/it-blue.jpg" alt="Version with department colours"></div><figcaption><span lang="en">1 · Department colours — four colours for seven courses</span><span lang="th">1 · สีตามภาควิชา — 4 สีสำหรับ 7 วิชา</span></figcaption></figure>
+  <figure><div class="shotf"><img src="img/it-gradient.jpg" alt="Version with gradient cards"></div><figcaption><span lang="en">2 · Gradient — too dark and heavy</span><span lang="th">2 · ไล่สี — มืดและหนักเกินไป</span></figcaption></figure>
+  <figure><div class="shotf pick"><img src="img/it-teal.jpg" alt="Final version with flat teal cards"></div><figcaption><b style="color:var(--teal)"><span lang="en">3 · Flat LEB2 teal — chosen</span><span lang="th">3 · teal ของ LEB2 สีเรียบ — เลือกใช้</span></b></figcaption></figure>
+ </div>
+ <div class="why">
+  <p lang="en"><b>Why teal wins:</b> with seven courses, four card colours made the page busy and competed with the red and orange that mean "due soon". Teal is already LEB2's brand colour, so the redesign still feels like LEB2, and the only colours left that carry meaning are urgency colours. Students tell courses apart by the large course code instead, and can recolour a card later from a settings menu.</p>
+  <p lang="th"><b>ทำไมเลือก teal:</b> 7 วิชากับ 4 สีทำให้หน้ารก และแย่งความสนใจจากสีแดงและส้มที่แปลว่า "ใกล้ส่ง" teal เป็นสีประจำของ LEB2 อยู่แล้ว ดีไซน์ใหม่จึงยังรู้สึกเป็น LEB2 และสีที่มีความหมายในหน้าเหลือแค่สีบอกความเร่งด่วน นักศึกษาแยกวิชาจากรหัสวิชาตัวใหญ่แทน และเปลี่ยนสีการ์ดเองได้ภายหลังจากเมนูตั้งค่า</p>
+ </div>
+ <div class="it" style="margin-top:26px">
+  <figure><div class="shotf"><img src="img/due-1.jpg" alt="Due card first version"></div><figcaption><span lang="en">Due card v1 — two tags fighting for the corner</span><span lang="th">การ์ดงาน v1 — ป้ายสองอันแย่งมุมกัน</span></figcaption></figure>
+  <figure><div class="shotf"><img src="img/due-2.jpg" alt="Due card second version"></div><figcaption><span lang="en">v2 — course tag top right, urgency at the bottom</span><span lang="th">v2 — ป้ายวิชามุมขวาบน ความเร่งด่วนอยู่ล่าง</span></figcaption></figure>
+  <figure><div class="shotf pick"><img src="img/due-3.jpg" alt="Due card final version"></div><figcaption><b style="color:var(--teal)"><span lang="en">Final — urgency and time on one line</span><span lang="th">ฉบับจริง — ความเร่งด่วนกับเวลาอยู่บรรทัดเดียว</span></b></figcaption></figure>
+ </div>
+</div></section>
+
+<style>
+.sys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px)}
+.sw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sw div{border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--card)}.sw i{display:block;height:64px}.sw span{display:block;padding:8px 10px;font-size:13.5px}.sw b{display:block;font-size:14px}
+.ty div{padding:12px 0;border-bottom:1px solid var(--line)}.ty div:last-child{border:0}
+.cp{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.cp span{background:var(--teal2);color:var(--teal);border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600}
+@media(max-width:860px){.sys{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cs-sys"><div class="wrap">
+ <h2><span lang="en">A small design system</span><span lang="th">Design system ขนาดเล็ก</span></h2>
+ <p class="lead"><span lang="en">Eleven components shared by every page, so a change to one updates desktop and mobile in both languages.</span><span lang="th">component 11 ชุดที่ทุกหน้าใช้ร่วมกัน แก้ที่เดียว เดสก์ท็อปและมือถือทั้งสองภาษาเปลี่ยนตาม</span></p>
+ <div class="sys">
+  <div>
+   <div class="sw" id="sw"></div>
+  </div>
+  <div class="ty">
+   <div><b style="font-size:30px;font-family:'Reddit Sans'">Reddit Sans</b><span class="meta" lang="en"> · English UI, 13–48 px</span><span class="meta" lang="th"> · UI ภาษาอังกฤษ 13–48 px</span></div>
+   <div><b style="font-size:30px;font-family:'Anuphan'">Anuphan ภาษาไทย</b><span class="meta" lang="en"> · Thai UI — Reddit Sans has no Thai glyphs</span><span class="meta" lang="th"> · UI ภาษาไทย เพราะ Reddit Sans ไม่มีตัวอักษรไทย</span></div>
+   <div><b><span lang="en">Corners</span><span lang="th">มุม</span></b> <span class="meta">8 px cards · 6 px buttons and tags</span></div>
+   <div class="cp"><span>Status chip</span><span>Assessment row</span><span>Rubric level</span><span>Weight group</span><span>Session row</span><span>Info row</span><span>Team member</span><span>Language switcher</span><span>Support button</span><span>Weight item</span><span>Back to top</span></div>
+  </div>
+ </div>
+</div></section>
+
+<style>
+.ph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ph figure .dev{background:#111;border-radius:28px;padding:8px}.ph figure img{border-radius:21px}
+@media(max-width:860px){.ph{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band soft" id="cs-mobile"><div class="wrap">
+ <h2><span lang="en">Mobile and Thai, from the same parts</span><span lang="th">มือถือและภาษาไทย จากชิ้นส่วนเดียวกัน</span></h2>
+ <p class="lead"><span lang="en">On a phone the sidebar becomes a row of tabs, tables become cards and submitting is a bottom sheet. Every screen also exists in Thai, and the language switch keeps you on the same page.</span><span lang="th">บนมือถือ sidebar กลายเป็นแถบแท็บ ตารางกลายเป็นการ์ด และการส่งงานเป็นแผ่นที่เลื่อนขึ้นจากด้านล่าง ทุกหน้ามีภาษาไทย และการสลับภาษาพาไปหน้าเดียวกัน</span></p>
+ <div class="ph">
+  <figure><div class="dev"><img src="img/m-home.jpg" alt="Mobile My Classes"></div><figcaption>My Classes</figcaption></figure>
+  <figure><div class="dev"><img src="img/m-aa.jpg" alt="Mobile Assessment Activity"></div><figcaption>Assessment Activity</figcaption></figure>
+  <figure><div class="dev"><img src="img/m-upload.jpg" alt="Mobile submit work bottom sheet"></div><figcaption><span lang="en">Submit work</span><span lang="th">ส่งงาน</span></figcaption></figure>
+  <figure><div class="dev"><img src="img/m-home-th.jpg" alt="Mobile My Classes in Thai"></div><figcaption><span lang="en">Thai version</span><span lang="th">ภาษาไทย</span></figcaption></figure>
+ </div>
+</div></section>
+
+<style>
+.nx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.nx div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}.nx h3{font-size:18px;margin-bottom:8px}.nx p{margin:0;color:var(--mute);font-size:15px}
+.learn{margin-top:28px;background:var(--dark);color:#fff;border-radius:16px;padding:clamp(20px,3vw,32px)}
+.learn h3{color:#a9bcff;margin-bottom:10px}.learn ul{margin:0;padding-left:20px;color:#d6dfe2}.learn li{margin:6px 0}
+@media(max-width:860px){.nx{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cs-next"><div class="wrap">
+ <h2><span lang="en">What's next</span><span lang="th">ขั้นต่อไป</span></h2>
+ <p class="lead"><span lang="en">The web comes first; an app can follow once the web version works well.</span><span lang="th">ปรับเว็บก่อน แล้วค่อยทำแอปเมื่อเว็บใช้งานได้ดีแล้ว</span></p>
+ <div class="nx">
+  <div><h3><span lang="en">Test with students</span><span lang="th">ทดสอบกับนักศึกษา</span></h3><p lang="en">Ask 3–5 classmates to find work due, open PS06, submit it and check a score in the prototype, and note where they get stuck.</p><p lang="th">ให้เพื่อน 3–5 คนลองหางานที่ต้องส่ง เปิด PS06 ส่งงาน และดูคะแนนใน prototype แล้วจดว่าติดตรงไหน</p></div>
+  <div><h3><span lang="en">Close the loop after submitting</span><span lang="th">อัปเดตสถานะหลังส่งงาน</span></h3><p lang="en">Move a submitted assignment from "To do" to "Submitted" on the Assessment Activity page straight away.</p><p lang="th">ย้ายงานที่ส่งแล้วจาก "ต้องทำ" ไป "ส่งแล้ว" ในหน้า Assessment Activity ทันที</p></div>
+  <div><h3><span lang="en">Installable web app</span><span lang="th">เว็บที่ติดตั้งเป็นแอปได้</span></h3><p lang="en">A progressive web app could send due-date reminders to a phone without building a separate native app.</p><p lang="th">ทำเป็น PWA เพื่อส่งการเตือนวันส่งงานเข้ามือถือ โดยไม่ต้องเขียนแอปแยก</p></div>
+ </div>
+ <div class="learn">
+  <h3><span lang="en">What I learned</span><span lang="th">สิ่งที่ได้เรียนรู้</span></h3>
+  <ul lang="en"><li>Keeping the old structure (header, sidebar, breadcrumb) let me change a lot without making regular users relearn the site.</li><li>Writing every change as a task with a click count made it easier to defend design decisions than "it looks cleaner".</li><li>Designing the empty, not-submitted and submitted states took more time than the main screens, and mattered just as much.</li></ul>
+  <ul lang="th"><li>การคงโครงเดิม (header, sidebar, breadcrumb) ทำให้เปลี่ยนได้เยอะโดยผู้ใช้เดิมไม่ต้องเรียนรู้ใหม่</li><li>การเล่าทุกการเปลี่ยนแปลงเป็น task พร้อมจำนวนคลิก ช่วยให้อธิบายเหตุผลได้ดีกว่าแค่ "ดูสะอาดขึ้น"</li><li>การออกแบบสถานะว่าง ยังไม่ส่ง และส่งแล้ว ใช้เวลามากกว่าหน้าหลัก และสำคัญไม่แพ้กัน</li></ul>
+ </div>
+ <div class="cta" style="margin-top:26px"><a class="btn p" href="#projects"><i class="ic l" aria-hidden="true"></i> <span lang="en">Back to projects</span><span lang="th">กลับไปหน้าโปรเจกต์</span></a><a class="btn" href="#contact"><span lang="en">Contact</span><span lang="th">ติดต่อ</span></a></div>
+</div></section>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:22px max(5vw,16px);color:var(--mute);font-size:14px}
+</style>
+<footer><div class="wrap"><span lang="en">© 2026 Chanaphath Malilert · UX/UI Designer, Computer Engineering at KMUTT · LEB2 is KMUTT's learning platform; the redesign is a personal, unofficial project.</span><span lang="th">© 2569 Chanaphath Malilert · LEB2 เป็นระบบการเรียนของ มจธ. งานรีดีไซน์นี้เป็นโปรเจกต์ส่วนตัว ไม่ใช่งานทางการ</span></div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const L=(en,th)=>`<span lang="en">${en}</span><span lang="th">${th}</span>`;
+// tasks
+const tasks=[
+ [L("Find an assignment's due date","หากำหนดส่งของงาน"),3,0,'3'],
+ [L("Open a newly posted assignment","เปิดงานที่อาจารย์เพิ่งสั่ง"),4,2,'3–4'],
+ [L("Check today's class time and room","ดูเวลาและห้องเรียนวันนี้"),2,0,'~2']];
+const mx=4;
+$('#tk').innerHTML=tasks.map(([t,o,n,ol])=>`<div><div class="t">${t}</div>
+ <div class="bar"><span>${L('Old','เดิม')}</span><i style="width:${o/mx*100}%"></i><b>${ol}</b></div>
+ <div class="bar n"><span>${L('New','ใหม่')}</span><i style="width:${Math.max(n/mx*100,1.2)}%"></i><b>${n}</b></div></div>`).join('');
+// before/after
+const fig=(src,cap,cls)=>`<figure class="${cls}"><span class="tag">${cls==='old'?L('Before','ก่อน'):L('After','หลัง')}</span><div class="shotf"><img src="img/${src}.jpg" alt="" loading="lazy"></div>${cap?`<figcaption>${cap}</figcaption>`:''}</figure>`;
+const chg=a=>`<div class="chg">${a.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}</div>`;
+const B=[
+ {h:L('My Classes: the work comes first','My Classes: เอางานขึ้นก่อน'),s:L('A new "Due soon" row sits above the courses, and each course card shows its teacher and next class.','แถว "Due soon" อยู่เหนือรายวิชา และการ์ดวิชาบอกอาจารย์และเวลาเรียนครั้งถัดไป'),old:'old-home',nw:'new-home',c:[
+  [L('Due soon row','แถว Due soon'),L('Red for tomorrow, orange for a few days, each with its course code.','แดงคือพรุ่งนี้ ส้มคืออีกไม่กี่วัน พร้อมรหัสวิชา')],
+  [L('Time and room on the card','เวลาและห้องบนการ์ด'),L('"Fri 13:30–16:30 · LIB108" — no need to open the syllabus.','"ศ. 13:30–16:30 · LIB108" ไม่ต้องเปิด syllabus')],
+  [L('Clear semester picker','ตัวเลือกภาคเรียนชัดขึ้น'),L('"Semester 1/2026" with Current and Summer tags.','"Semester 1/2026" มีป้าย Current และ Summer')]]},
+ {h:L('Syllabus: scannable cards','Syllabus: การ์ดที่กวาดตาอ่านได้'),s:L('The same content, split into cards by what students look for.','เนื้อหาเดิม แบ่งเป็นการ์ดตามสิ่งที่นักศึกษามองหา'),old:'old-syllabus',nw:'new-syllabus',c:[
+  [L('Announcement on top','ประกาศอยู่บนสุด'),L('A yellow box students see the moment they open the course.','กล่องสีเหลืองที่เห็นทันทีเมื่อเปิดวิชา')],
+  [L('This week highlighted','เน้นสัปดาห์ปัจจุบัน'),L('The schedule marks the current week and tags weeks with work.','ตารางเน้นสัปดาห์นี้และติดป้ายสัปดาห์ที่มีงาน')],
+  [L('Grouped weighting','สัดส่วนคะแนนเป็นกลุ่ม'),L('Problem sets, quizzes and exams collapse into groups with totals.','งาน ควิซ และสอบ พับเป็นกลุ่มพร้อมผลรวม')]]},
+ {h:L('Assessment Activity: status at a glance','Assessment Activity: เห็นสถานะในครั้งเดียว'),s:L('A summary of to do, submitted, late and missing, then the work grouped by status.','สรุปงานที่ต้องทำ ส่งแล้ว ส่งช้า และขาดส่ง แล้วตามด้วยงานที่จัดกลุ่มตามสถานะ'),old:'old-aa',nw:'new-aa',c:[
+  [L('Status chips','ป้ายสถานะ'),L('One colour per state, reused on every page.','สีเดียวต่อสถานะ ใช้ซ้ำทุกหน้า')],
+  [L('One clear action per row','ปุ่มหลักหนึ่งปุ่มต่อแถว'),L('Submit or View, with the rest in a ⋯ menu.','ส่งงาน หรือ ดู ส่วนที่เหลืออยู่ในเมนู ⋯')],
+  [L('Weight column removed','ตัดคอลัมน์ Weight'),L('It already lives in the syllabus.','มีอยู่ในหน้า syllabus แล้ว')]]},
+ {h:L('Assignment detail: the score is the headline','รายละเอียดงาน: คะแนนคือพาดหัว'),s:L('The score card is the first thing on the right, and the rubric shows which level the instructor expects.','การ์ดคะแนนเป็นสิ่งแรกทางขวา และ rubric บอกว่าอาจารย์คาดหวังระดับไหน'),old:'old-ps02',nw:'new-ps02',c:[
+  [L('Big score','คะแนนตัวใหญ่'),L('"100 / 100 pts" with a progress bar and grading date.','"100 / 100 pts" พร้อมแถบคะแนนและวันที่ตรวจ')],
+  [L('Readable rubric','rubric อ่านง่าย'),L('Levels as cards; the expected level is outlined.','ระดับเป็นการ์ด ระดับที่คาดหวังมีกรอบเน้น')],
+  [L('Distinct side column','คอลัมน์ขวาแยกชัด'),L('Submission and feedback stand apart from the brief.','การส่งงานและคำติชมแยกจากรายละเอียดงาน')]]}];
+let html=B.map(b=>`<article><h3>${b.h}</h3><p class="sub">${b.s}</p><div class="pair">${fig(b.old,'','old')}${fig(b.nw,'','new')}</div>${chg(b.c)}</article>`).join('');
+html+=`<article><h3>${L('Submitting: proof that it went through','การส่งงาน: มีหลักฐานว่าส่งถึงจริง')}</h3><p class="sub">${L('Answers the most common worry: "did my upload actually submit?"','ตอบความกังวลที่เจอบ่อยที่สุด: "อัปโหลดแล้วส่งไปจริงไหม"')}</p>
+<div class="duo" style="margin-bottom:22px">${fig('old-submit',L('The old "Submit Assessment" window','หน้าต่าง "Submit Assessment" แบบเดิม'),'old')}
+<div class="chg" style="grid-template-columns:1fr;margin-top:30px">${[
+ [L('"Save", not "Submit"','ปุ่มเขียนว่า "Save" ไม่ใช่ "Submit"'),L('The only button says Save, so students can’t tell whether the work was sent or just stored. New: "Submit 1 file".','ปุ่มเดียวเขียนว่า Save นักศึกษาเลยไม่รู้ว่าส่งแล้วหรือแค่บันทึก แบบใหม่ใช้ "ส่งงาน (1 ไฟล์)"')],
+ [L('No upload progress','ไม่บอกความคืบหน้าการอัปโหลด'),L('A red note says not to close the page until uploading finishes, but nothing shows when it has. New: "1.82 MB · Uploaded" with a check mark.','มีข้อความสีแดงบอกว่าอย่าปิดหน้าจนกว่าจะอัปโหลดเสร็จ แต่ไม่มีอะไรบอกว่าเสร็จแล้ว แบบใหม่แสดง "1.82 MB · อัปโหลดแล้ว" พร้อมเครื่องหมายถูก')],
+ [L('Cut-off file name, no confirmation','ชื่อไฟล์ถูกตัด และไม่มีหน้ายืนยัน'),L('"cpe333_we…" hides which file was attached, and after saving there’s no receipt. New: full file name, then a green confirmation with the time.','"cpe333_we…" ทำให้ไม่รู้ว่าแนบไฟล์ไหน และกดแล้วไม่มีหลักฐาน แบบใหม่แสดงชื่อไฟล์เต็ม แล้วขึ้นยืนยันสีเขียวพร้อมเวลา')]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('')}</div></div>
+<div class="flow">
+ <figure><span class="n">1</span><div class="shotf"><img src="img/new-ps06.jpg" alt="" loading="lazy"></div><figcaption>${L('Not submitted — due in 2 days, one Submit work button','ยังไม่ส่ง — อีก 2 วันถึงกำหนด มีปุ่มส่งงานปุ่มเดียว')}</figcaption></figure>
+ <figure><span class="n">2</span><div class="shotf"><img src="img/new-upload.jpg" alt="" loading="lazy"></div><figcaption>${L('Review the file, who will see it, then submit','ตรวจไฟล์ ดูว่าใครจะเห็น แล้วกดส่ง')}</figcaption></figure>
+ <figure><span class="n">3</span><div class="shotf"><img src="img/new-submitted.jpg" alt="" loading="lazy"></div><figcaption>${L('Green confirmation with time, file and "2 days early"','ยืนยันสีเขียว บอกเวลา ไฟล์ และ "ส่งก่อนกำหนด 2 วัน"')}</figcaption></figure>
+</div></article>`;
+html+=`<article><h3>${L('Notifications and support','แจ้งเตือนและแชทช่วยเหลือ')}</h3><p class="sub">${L('New work, quizzes, makeup or cancelled classes and files to download before class arrive in one panel. The old support form became a chat that already knows who you are and when the team is in.','งานใหม่ ควิซ สอนชดเชย งดเรียน และไฟล์ที่ต้องโหลดก่อนเรียน มารวมในหน้าต่างเดียว ส่วนฟอร์มแจ้งปัญหาเดิมกลายเป็นแชทที่รู้อยู่แล้วว่าคุณเป็นใคร และบอกเวลาที่ทีมงานอยู่')}</p>
+<div class="duo">${fig('new-home-notif',L('Bell <i class="ic r" aria-hidden="true"></i> PS06: 2 clicks to the assignment','กดกระดิ่ง <i class="ic r" aria-hidden="true"></i> PS06: 2 คลิกถึงหน้างาน'),'new')}
+<div class="pair">${fig('old-chat',L('Old: a form asking for name and email','เดิม: ฟอร์มให้กรอกชื่อและอีเมล'),'old')}${fig('support',L('New: details filled in, topic buttons, office hours','ใหม่: ข้อมูลกรอกให้แล้ว มีปุ่มหัวข้อ และเวลาทำการ'),'new')}</div></div></article>`;
+$('#ba').innerHTML=html;
+// featured, selected work, experience
+const F=[
+ {id:'leb2-card',k:'2026 · Personal project · UX/UI redesign',t:'LEB2 learning platform redesign',d:'Redesigned KMUTT’s LMS so students see what’s due first: My Classes, Syllabus, Assessment Activity, assignment detail and a clearer submission flow.',s:['UX/UI','Figma','Prototyping','Design system'],m:['3<i class="ic r" aria-label="to"></i>0','clicks to find a due date'],go:['#leb2','View case study'],v:'<div class="vis lb"><img src="img/new-home.jpg" alt="Redesigned LEB2 My Classes page" loading="lazy"></div>'},
+ {id:'p-waiyakon',k:'2022 · RSU Academic Competition · UX/UI design',t:'WAIYAKON – AI for Analyzing Thai Spelling',d:'A website whose AI splits Thai words into syllables and labels consonants, vowels, finals, tones and vowel length. I designed the website’s interface in Figma for foreign learners of Thai, Thai teachers and companies.',s:['UX/UI','Figma','Website'],m:['2nd','Runner-up'],go:['https://github.com/SyntaxWaiyakorn/waiyakon','View code on GitHub',1],v:'<div class="vis sy" aria-label="The Thai word for grammar split into three syllables"><div><b>ไว</b><b>ยา</b><b>กรณ์</b></div><span>Syllable segmentation of a Thai word</span></div>'},
+ {id:'p-plant',k:'2024 · E-SAN Agricultural Innovation Hackathon · mobile app',t:'Plant Disease Forecasting App',d:'Forecasts plant disease outbreaks from satellite NDVI data. I designed the farmer-facing mobile app in Figma: a field overview, a satellite view of each plot and a disease spread forecast by date.',s:['Mobile app','Figma','NDVI'],m:['1st','Runner-up'],go:['https://www.figma.com/proto/RVV76PtBPcuGjhvxpqOYWE/MODELLITE?node-id=63-95&amp;p=f&amp;viewport=-803%2C212%2C0.46&amp;t=QMfwo67wtHPUTzd1-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;page-id=0%3A1','View prototype in Figma',1],v:'<div class="vis ph"><img src="img/plant-home.jpg" alt="App home screen listing a field" loading="lazy"><img src="img/plant-predict.jpg" alt="Disease spread forecast map by date" loading="lazy"><img src="img/plant-analyze.jpg" alt="Satellite view of a plot with its size" loading="lazy"></div>'}];
+$('#fp').innerHTML=F.map(c=>`<article class="fc" id="${c.id}">${c.v||''}<div class="meta">${c.k}</div><h3>${c.t}</h3><p>${c.d}</p><div class="chips">${c.s.map(x=>`<span>${x}</span>`).join('')}</div><div class="mt"><b>${c.m[0]}</b><span>${c.m[1]}</span></div>${c.go?`<a class="go" href="${c.go[0]}"${c.go[2]?' target="_blank" rel="noopener"':''}>${c.go[1]} <i class="ic ${c.go[2]?'x':'r'}" aria-hidden="true"></i></a>`:''}</article>`).join('');
+const W=[
+ {id:'p-drone',t:'Autonomous Delivery Drone',y:'2026',c:'Autonomous Aerial Vehicle Challenge',f:['Honorable Mention','Communication and ground station lead','ArUco target detection on a Raspberry Pi 5']},
+ {id:'p-rocket',t:'Solid Rocket Motor and Test Stand',y:'2025',c:'Spaceport America Cup · STA Rocket Team',f:['10,000 ft solid motor category','Passed the Technical Report round','Load-cell test stand electronics and data-acquisition software','Sorbitol-based propellant']},
+ {id:'p-cubesat',t:'CubeSat Attitude Control Test Platform',y:'2025',c:'Research project',f:['Best Paper Award, IAAI 2025','Hollow sphere platform for attitude control tests']},
+ {id:'p-sat',t:'School Satellite Competition',y:'2024',c:'Team competition',f:['Top 16 teams']},
+ {id:'p-vos',t:'Your Voice Matters',y:'2026',c:'Big Data System Design · group project',f:['Voice of Student system for collecting and analysing feedback','Presented as a video']}];
+$('#sw2').innerHTML=W.map(w=>`<article class="wc" id="${w.id}"><div class="meta">${w.y} · ${w.c}</div><h3>${w.t}</h3><ul>${w.f.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+const X=[
+ ['Club','Vice President','Space Technology and Astronomy Club (STA), KMUTT','Helps run the club and led its booth at KMUTT Open House 2024–2026.'],
+ ['Club','Project Manager, Rocket Team','STA Club, KMUTT','Manages the team behind the solid rocket motor and test stand for Spaceport America Cup 2025.'],
+ ['2026','Communication and Ground Station Lead','Autonomous delivery drone team','Built the drone-to-ground link and target detection for the Autonomous Aerial Vehicle Challenge.'],
+ ['Talks','Speaker','UNISEC Thailand Meeting 1 and 2','Presented the club’s progress to experts and other universities.'],
+ ['Camp','Head of Registration and Staff','COMCAMP','Ran registration for the computer engineering camp.'],
+ ['Camp','Python Instructor and Activity Staff','MODCOM camp','Taught Python and ran camp activities.'],
+ ['Year 1–2','Student Committee','Department of Computer Engineering, KMUTT','Represented students in the department.']];
+$('#xp').innerHTML=X.map(([d,r,o,p])=>`<li><span class="d">${d}</span><div><b>${r}</b><span class="o">${o}</span><p>${p}</p></div></li>`).join('');
+
+// awards
+const AW=[
+ ['2026','Honorable Mention','Autonomous Aerial Vehicle Challenge 2026','#p-drone','Delivery drone'],
+ ['2025','Best Paper Award','Innovation Aviation &amp; Aerospace Industry International Conference 2025','#education','Publication'],
+ ['2024','Top 16 teams','School Satellite Competition 2024','#p-sat','Project'],
+ ['2024','1st Runner-up','E-SAN Agricultural Innovation Hackathon 2024','#p-plant','Plant disease app'],
+ ['2022','2nd Runner-up','RSU Academic Competition 2022','#p-waiyakon','WAIYAKON']];
+$('#awl').innerHTML=AW.map(([y,b,s,h,l])=>`<li><span class="y">${y}</span><div><b>${b}</b><span>${s}</span></div><a href="${h}">${l} <i class="ic r" aria-hidden="true"></i></a></li>`).join('');
+// skills
+const S=[[L('Design','ดีไซน์'),['Figma','Wireframes','Interactive prototyping','Usability testing','Components &amp; variants','Auto layout','Design systems','Responsive design','Bilingual UI (TH/EN)','Canva']],
+ [L('Software and AI','ซอฟต์แวร์และ AI'),['Python','HTML','CSS','JavaScript','Git / GitHub','OpenCV']],
+ [L('Hardware and engineering','ฮาร์ดแวร์และวิศวกรรม'),['Raspberry Pi','Load cells / sensors']],
+ [L('Soft skills','ทักษะอื่น'),[L('Project management','การบริหารโปรเจกต์'),L('Team leadership','การเป็นผู้นำทีม'),L('Public speaking','การพูดในที่สาธารณะ'),L('Teaching','การสอน')]],
+ [L('Languages','ภาษา'),[L('Thai (native)','ไทย (ภาษาแม่)'),L('English','อังกฤษ')]]];
+$('#skl').innerHTML=S.map(([h,a])=>`<div class="skg"><b>${h}</b><div class="sk">${a.map(x=>`<span>${x}</span>`).join('')}</div></div>`).join('');
+// swatches
+const sw=[['#027D84','Teal','LEB2 brand · primary'],['#2C343F','Ink','Header · sidebar'],['#FFD84A','Announcement','Yellow · notices'],['#D92D20','Due tomorrow','Red · urgent'],['#B54708','Due soon','Orange · days left'],['#067647','Done','Green · submitted']];
+$('#sw').innerHTML=sw.map(([c,n,u])=>`<div><i style="background:${c}"></i><span><b>${n}</b>${c} · ${u}</span></div>`).join('');
+// language
+const root=document.documentElement;
+// English only for now; Thai text stays in the source, hidden
+root.dataset.lang='en';root.lang='en';
+// routing
+const csIds=['leb2','cs-scope','cs-problem','cs-voices','cs-tasks','cs-ba','cs-iter','cs-sys','cs-mobile','cs-next'];
+const route=()=>{const h=location.hash.slice(1)||'home';const cs=csIds.includes(h);
+ $('#v-home').hidden=cs;$('#v-leb2').hidden=!cs;
+ document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.dataset.r===(cs?'projects':h)||(h==='home'&&a.dataset.r==='home')));
+ const el=document.getElementById(h);
+ if(h==='leb2'||h==='home'||!el) window.scrollTo(0,0); else requestAnimationFrame(()=>el.scrollIntoView());};
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
